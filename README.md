@@ -52,14 +52,8 @@ If you save a modified copy, use *File → Save a copy in Drive* so your changes
 
 You are encouraged to use generative AI to research, to write and debug code and to understand error messages. The forums are designed with that in mind: what they ask from you is what an AI assistant cannot produce on your behalf. That means the examples you choose, the outputs you obtained when you ran the code, the decisions you make and the reasons behind them.
 
-Check every AI output you use, and acknowledge it at the end of each forum post, as described in the syllabus. One line is enough, for example: *AI use: ChatGPT to write the hybrid-search function and to explain a shape error; the test cases and the analysis are mine.*
-
-Never paste confidential company data into an AI tool or into the forum. Anonymised or realistic invented examples are fine.
-
 ## Data
 
 The disaster-tweet files used in the transfer-learning practice come from Kaggle's [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started) competition and remain subject to its competition rules.
 
-## Previous edition
 
-The practices used in the previous part-time edition are archived under the git tag [`mbds-pt-2025`](https://github.com/acastellanos-ie/NLP-MBD-EN-PT/tree/mbds-pt-2025).
